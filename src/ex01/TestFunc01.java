@@ -19,7 +19,7 @@ import java.util.Scanner;
  * 번호 이름  총점 평균 등급
  * num, name, tot, avg, grade
  * 
- * 
+ * ddd
  */
 public class TestFunc01 {
 	// 지역변수 : local vairable {}안에서 만들었고 {} 벗어나면 사라짐
